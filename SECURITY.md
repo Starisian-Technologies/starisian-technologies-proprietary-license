@@ -4,7 +4,10 @@
 
 Please do **not** report security vulnerabilities through public GitHub issues.
 
-If you discover a potential security risk or a data leak within our linguistic datasets or marketing systems, please report it privately using GitHub Private Vulnerability Reporting / the repository Security Advisories feature. If that is unavailable, contact the security team at **security@example.com**.
+Report vulnerabilities privately through the repository's GitHub Security
+Advisories. If private reporting is unavailable, contact the repository's
+designated security owner privately to obtain an approved reporting channel.
+Keep vulnerability details out of the initial contact.
 
 Please include enough detail to reproduce the issue, and do not disclose vulnerability details publicly until we have investigated and provided guidance.
 
