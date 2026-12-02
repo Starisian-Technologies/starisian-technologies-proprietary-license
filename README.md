@@ -15,6 +15,10 @@ The bootstrap provides instructions. Select and verify applicable shared
 caller workflows during installation. Inherited files alone do not establish
 App access, distribution, freshness or conformance.
 
+After read access is configured, the manual **Verify Code Conformance pin**
+workflow can check the inherited reusable-workflow pin. Follow the checklist
+for the remaining evidence.
+
 Review [code ownership](CODE_OWNERSHIP.md), [contribution policy](CONTRIBUTING.md)
 and [private security reporting](SECURITY.md) for this template.
 
