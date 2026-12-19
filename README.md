@@ -33,4 +33,4 @@ See [`LICENSE.md`](./LICENSE.md) for full terms.
 
 ---
 
-*© 2026 Starisian Technologies (Max Barrett). All Rights Reserved. Patent Pending.*
+*© 2026 Starisian Technologies (Max Barrett). All Rights Reserved.*

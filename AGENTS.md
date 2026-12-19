@@ -8,11 +8,19 @@ installation, stale evidence and unresolved conflicts before dependent work.
 
 ## Governing registries
 
-- [Architecture Governance Registry](https://github.com/Starisian-Technologies/sparxstar-architecture-governance-registry)
-- [Code Conformance](https://github.com/Starisian-Technologies/sparxstar-code-conformance)
-- [Product Specification Registry](https://github.com/Starisian-Technologies/sparxstar-product-specification-registry)
-- [Contracts Registry](https://github.com/Starisian-Technologies/sparxstar-contracts-registry)
+- [Architecture Governance Registry](https://github.com/Starisian-Technologies/sparxstar-architecture-governance-registry) — governance, ADRs and invariants.
+- [Code Conformance](https://github.com/Starisian-Technologies/sparxstar-code-conformance) — shared workflows and how code is built and checked.
+- [Product Specification Registry](https://github.com/Starisian-Technologies/sparxstar-product-specification-registry) — product technical specifications.
+- [Contracts Registry](https://github.com/Starisian-Technologies/sparxstar-contracts-registry) — contracts between services.
 - [Infrastructure Contract Specification](https://github.com/Starisian-Technologies/sparxstar-infrastructure-contract-specification)
+
+## Work pointers
+
+- [Issue assignment and repository scope](GOVERNANCE-SETUP.md)
+- [Open work priorities and pull request review workflow](https://github.com/Starisian-Technologies/sparxstar-architecture-governance-registry/blob/main/standards/review-rules.md)
+- [Definition of Completeness and evidence table](https://github.com/Starisian-Technologies/sparxstar-architecture-governance-registry/blob/main/standards/definition-of-completeness.md)
+- [Required proprietary source-file header](LICENSE_HEADER.md)
+- [Current-source lookup, questions and escalation](https://github.com/Starisian-Technologies/sparxstar-code-conformance/blob/main/docs/platform-setup/GOVERNANCE-INITIALIZATION.md)
 
 ## Working rules
 
