@@ -1,8 +1,10 @@
 # Starisian Technologies License Headers
 
-All Starisian Technologies code is **proprietary**. [`LICENSE.md`](LICENSE.md)
-is the only license. Every source file states that in one of the headers
-below. Third-party materials retain their own notices under the General Terms of [`LICENSE.md`](LICENSE.md).
+Starisian Technologies’ proprietary code is governed by [`LICENSE.md`](LICENSE.md).
+Use the headers below for Starisian’s own proprietary source files. The full
+license controls over these abbreviated notices, including its third-party,
+customer, partner and community materials provisions. Do not replace upstream
+notices or apply the proprietary header to third-party materials.
 
 The headers below are the only approved wording. Each one appears in every
 comment syntax the template covers. Change only the comment delimiters, never
