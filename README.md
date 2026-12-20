@@ -26,8 +26,9 @@ and [private security reporting](SECURITY.md) for this template.
 
 ## License
 
-All files in this repository — including the license text itself — are the exclusive property of **Starisian Technologies**.  
-See [`LICENSE.md`](./LICENSE.md) for full terms.
+Starisian Technologies reserves its rights in its proprietary materials.
+Third-party, customer, partner and community materials retain their applicable
+rights. See [`LICENSE.md`](./LICENSE.md) for the full proposed terms.
 
 **This software is NOT open source.** Viewing this repository on GitHub does not grant any rights beyond those explicitly stated in `LICENSE.md` and the [GitHub Terms of Service](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service).
 
