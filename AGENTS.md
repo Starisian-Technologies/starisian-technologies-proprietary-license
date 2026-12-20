@@ -36,12 +36,14 @@ installation, stale evidence and unresolved conflicts before dependent work.
 
 ## License: proprietary only
 
-All Starisian Technologies code is proprietary. [`LICENSE.md`](LICENSE.md) is
-the only license. Every source file opens with a header from
-[`LICENSE_HEADER.md`](LICENSE_HEADER.md), copied exactly in the file's comment
-syntax. Never add an SPDX identifier line, BSL 1.1 fields (Change Date,
-Change License), or any other license's header or name. Keep the `license-headers` CI
-job, and run it locally before opening a pull request:
+Starisian Technologies’ own proprietary code is governed by [`LICENSE.md`](LICENSE.md).
+Every proprietary source file opens with a header from [`LICENSE_HEADER.md`](LICENSE_HEADER.md),
+copied exactly in the file's comment syntax. Do not add other license markers to proprietary files.
+Third-party materials retain their upstream notices and licenses; do not change or remove
+required attribution. The header checker exempts vendored and generated trees. If a required
+third-party notice or license conflicts with the checker outside those trees, escalate for review
+rather than remove the notice or bypass the check. Keep the `license-headers` CI job, and run it
+locally before opening a pull request:
 
 ```bash
 python3 .github/scripts/check-license-headers.py
