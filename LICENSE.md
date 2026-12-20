@@ -1,8 +1,8 @@
 # STARISIAN TECHNOLOGIES PROPRIETARY LICENSE
 
-**Proposed version 1.0** · **Effective date pending approval**
+**Owner-approved version 1.0.0** · **Proposed effective date: December 20, 2026 (pending final review and publication)**
 
-Draft for owner and legal review; not approved for publication or portfolio-wide adoption.
+Owner-approved terms; pending final review and publication. Not yet released or adopted across the portfolio.
 
 ## 1. Notice, scope and definitions
 
@@ -75,7 +75,7 @@ Copyright ©2024–2026 Starisian Technologies. All rights reserved.
 
 **5.1 DISCLAIMER OF WARRANTIES.** TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE MATERIALS AND ANY OUTPUTS ARE PROVIDED “AS IS” AND “AS AVAILABLE”, WITH ALL FAULTS AND WITHOUT WARRANTY OF ANY KIND. STARISIAN DISCLAIMS ALL WARRANTIES, EXPRESS, IMPLIED OR STATUTORY, INCLUDING THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, NON-INFRINGEMENT, ACCURACY AND QUIET ENJOYMENT.
 
-**5.2 LIMITATION OF LIABILITY.** TO THE MAXIMUM EXTENT PERMITTED BY LAW, NEITHER STARISIAN NOR ITS OWNERS, AFFILIATES, OFFICERS, EMPLOYEES, CONTRACTORS, CONTRIBUTORS OR LICENSORS WILL BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY OR PUNITIVE DAMAGES, OR FOR ANY LOSS OF DATA, PROFITS, REVENUE OR GOODWILL, ARISING FROM OR RELATED TO THE MATERIALS, ANY OUTPUTS OR THIS LICENCE, HOWEVER CAUSED AND UNDER ANY THEORY OF LIABILITY, EVEN IF ADVISED OF THE POSSIBILITY. THEIR TOTAL LIABILITY FOR ALL CLAIMS WILL NOT EXCEED [AMOUNT], OR THE AMOUNT YOU PAID STARISIAN FOR THE MATERIALS IN THE TWELVE MONTHS BEFORE THE CLAIM, WHICHEVER IS GREATER.
+**5.2 LIMITATION OF LIABILITY.** TO THE MAXIMUM EXTENT PERMITTED BY LAW, NEITHER STARISIAN NOR ITS OWNERS, AFFILIATES, OFFICERS, EMPLOYEES, CONTRACTORS, CONTRIBUTORS OR LICENSORS WILL BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY OR PUNITIVE DAMAGES, OR FOR ANY LOSS OF DATA, PROFITS, REVENUE OR GOODWILL, ARISING FROM OR RELATED TO THE MATERIALS, ANY OUTPUTS OR THIS LICENCE, HOWEVER CAUSED AND UNDER ANY THEORY OF LIABILITY, EVEN IF ADVISED OF THE POSSIBILITY. THEIR TOTAL LIABILITY FOR ALL CLAIMS WILL NOT EXCEED THE GREATER OF ONE HUNDRED UNITED STATES DOLLARS (USD $100) OR THE AMOUNT YOU PAID STARISIAN FOR THE RELEVANT PRODUCT OR SERVICE DURING THE TWELVE MONTHS BEFORE THE CLAIM.
 
 **5.3 Termination.** Any permission granted under this Licence ends automatically, without notice, if You breach it, subject to mandatory law and any controlling Agreement. Upon termination You must cease unauthorised use and return or securely destroy confidential Materials and copies as required by the applicable Agreement, except where lawful retention is required. Sections 2, 3, 4 and 5 survive to the extent applicable; termination does not extinguish independent third-party or mandatory legal rights.
 
@@ -96,7 +96,7 @@ Copyright ©2024–2026 Starisian Technologies. All rights reserved.
 
 **5.10 Assignment.** You may not assign or transfer any right under this Licence. Starisian may assign this Licence and its rights in the Materials, including to any entity that carries on its business.
 
-**5.11 Contact.** Licensing enquiries: [contact address]. GitHub: [@StarisianDevelopment](https://github.com/starisiandevelopment).
+**5.11 Contact.** Licensing enquiries: [support@sparxstar.com](mailto:support@sparxstar.com). GitHub: [@StarisianDevelopment](https://github.com/starisiandevelopment).
 
 **5.12 Related policies, standards and agreements.** This Licence shall be read in conjunction with the applicable policies, standards and agreements established by Starisian Technologies, including, without limitation:
 
