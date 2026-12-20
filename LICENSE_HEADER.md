@@ -1,8 +1,12 @@
 # Starisian Technologies License Headers
 
-This file defines the required license header for every source file in this repository.
+All Starisian Technologies code is **proprietary**. [`LICENSE.md`](LICENSE.md)
+is the only license. Every source file states that in one of the headers
+below. Third-party materials retain their own notices under the General Terms of [`LICENSE.md`](LICENSE.md).
 
-Copy the appropriate header into every source file in a Starisian Technologies project.
+The headers below are the only approved wording. Each one appears in every
+comment syntax the template covers. Change only the comment delimiters, never
+the text.
 
 ---
 
@@ -10,9 +14,9 @@ Copy the appropriate header into every source file in a Starisian Technologies p
 
 Use in all primary source files (e.g., main modules, core libraries, dataset processors).
 
-Every source file must begin with the appropriate header block below.
+### Full, `/* */`: JavaScript, TypeScript, PHP
 
-```
+```text
 /************************************************************************
  * STARISIAN TECHNOLOGIES PROPRIETARY AND CONFIDENTIAL
  * __________________
@@ -32,13 +36,10 @@ Every source file must begin with the appropriate header block below.
  ************************************************************************/
 ```
 
-Use the same text in PHP and JavaScript/TypeScript files with `/* */`
-comments, in Python files with `#` comments, and in HTML/Markdown files with
-`<!-- -->` comments.
+### Full, `#`: Python, shell
 
-### Python
-
-```
+```text
+# ************************************************************************
 # STARISIAN TECHNOLOGIES PROPRIETARY AND CONFIDENTIAL
 # __________________
 #
@@ -54,12 +55,14 @@ comments, in Python files with `#` comments, and in HTML/Markdown files with
 # Employment Agreement. Dissemination, reproduction, or reverse
 # engineering of this material is strictly forbidden unless prior
 # written permission is obtained from Starisian Technologies.
+# ************************************************************************
 ```
 
-### HTML / Markdown
+### Full, `<!-- -->`: HTML and Markdown where applicable
 
-```
+```text
 <!--
+************************************************************************
 STARISIAN TECHNOLOGIES PROPRIETARY AND CONFIDENTIAL
 __________________
 
@@ -75,6 +78,7 @@ Starisian Technologies Service Agreement, Commercial License, or
 Employment Agreement. Dissemination, reproduction, or reverse
 engineering of this material is strictly forbidden unless prior
 written permission is obtained from Starisian Technologies.
+************************************************************************
 -->
 ```
 
@@ -84,7 +88,9 @@ written permission is obtained from Starisian Technologies.
 
 Use in secondary or supporting files (e.g., utility helpers, config files, templates).
 
-```
+### Short, `/* */`: JavaScript, TypeScript, PHP
+
+```text
 /************************************************************************
  * STARISIAN TECHNOLOGIES - PROPRIETARY AND CONFIDENTIAL
  * Copyright © 2026 Starisian Technologies (Max Barrett)
@@ -92,17 +98,49 @@ Use in secondary or supporting files (e.g., utility helpers, config files, templ
  ************************************************************************/
 ```
 
-Use the same text in PHP and JavaScript/TypeScript files with `/* */`
-comments, in Python files with `#` comments, and in HTML/Markdown files with
-`<!-- -->` comments.
+### Short, `#`: Python, shell
+
+```text
+# ************************************************************************
+# STARISIAN TECHNOLOGIES - PROPRIETARY AND CONFIDENTIAL
+# Copyright © 2026 Starisian Technologies (Max Barrett)
+# Jurisdiction: Los Angeles, CA
+# ************************************************************************
+```
+
+### Short, `<!-- -->`: HTML and Markdown where applicable
+
+```text
+<!--
+************************************************************************
+STARISIAN TECHNOLOGIES - PROPRIETARY AND CONFIDENTIAL
+Copyright © 2026 Starisian Technologies (Max Barrett)
+Jurisdiction: Los Angeles, CA
+************************************************************************
+-->
+```
 
 ---
 
-## Notes
+## Placement
 
+- The header comes before any other content: imports, docstrings,
+  directives and `"use strict"`.
+- A shebang (`#!`) stays on line 1, and the header follows it.
+- In PHP, the header follows the opening `<?php` line.
+- In Python, the header comes before the module docstring.
+- `__init__.py` files are exempt. They may be empty or contain only package
+  declarations.
 
--   `__init__.py` files are exempt --- they may be empty or contain only package declarations.
--   Headers must appear before any other content in the file (including docstrings and imports).
--   For Python files, the header appears before the module docstring.
+Third-party, vendored and generated trees (`vendor/`, `node_modules/`, `dist/`,
+`build/`) keep their upstream notices and are not scanned. Files that cannot
+hold comments, such as JSON, are covered by `LICENSE.md` alone. The scan for
+other licenses' markers still applies to them.
+
+Run the same check locally before opening a pull request:
+
+```bash
+python3 .github/scripts/check-license-headers.py
+```
 
 *© 2026 Starisian Technologies (Max Barrett). All Rights Reserved.*

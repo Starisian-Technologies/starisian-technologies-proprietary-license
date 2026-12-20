@@ -4,12 +4,64 @@ Copyright © 2026 Starisian Technologies (Max Barrett). All Rights Reserved.
 
 ---
 
+**Proposed version 1.0** · **Effective date pending approval**
+
+## GENERAL TERMS
+
+These terms apply to both the public repository license and the private / commercial license. The ownership claims and restrictions in both licenses are subject to these terms.
+
+### 1. Third-Party Materials and Intellectual Property
+
+Starisian Technologies claims no ownership of third-party software, libraries, packages, frameworks, SDKs, models, datasets, content, trademarks or other intellectual property incorporated into, distributed with, or utilized by its products and services. Such materials remain subject to their respective licenses, rights and conditions. Nothing in this License supersedes or restricts rights validly granted under applicable third-party licenses.
+
+### 2. Customer and Partner Intellectual Property
+
+The use of Starisian Technologies products, services or infrastructure does not, in itself, transfer ownership of customer, contributor or partner intellectual property, content, data or cultural materials to Starisian Technologies. Rights to such materials, including AI-assisted outputs, shall be governed by applicable law and the relevant agreements and policies.
+
+### 3. Trademarks and Branding
+
+No permission is granted to use the names, trademarks, service marks, logos, branding or other commercial identifiers of Starisian Technologies or its products, except as expressly authorized in writing or permitted by applicable law.
+
+### 4. Related Policies, Standards and Agreements
+
+This License shall be read in conjunction with the applicable policies, standards and agreements established by Starisian Technologies, including, without limitation:
+
+- Privacy Policy
+- Terms of Use
+- Acceptable Use Policy
+- Intellectual Property Policy
+- Responsible AI Policy
+- AI-Assisted Software Development Standard
+- AI Training Data and Model Governance Standard
+- Third-Party Software and Open-Source Licensing Standard
+- Information Security and Confidentiality Policy
+- Responsible Disclosure Policy
+- Accessibility Policy
+- Educational Technology Standard
+- Child Safety and Safeguarding Policy
+- Data Retention and Disposal Policy
+- Cultural Heritage and Data Sovereignty Policy
+- Internationalization and Localization Standard
+- Business Continuity and Disaster Recovery Policy
+
+Such policies and standards may be established, maintained, supplemented and revised independently of this License. Applicable contractual policies are incorporated by reference where made available and validly accepted. Internal operational standards do not independently impose obligations upon licensees.
+
+### 5. International Application
+
+This License is intended for worldwide application, subject to mandatory applicable laws, regulations, export controls and legally enforceable third-party rights. Nothing in this License shall be interpreted as excluding rights that cannot lawfully be restricted.
+
+### 6. Language and Version Control
+
+This License shall carry a version number and effective date. Translations may be provided for accessibility and convenience. Where legally permitted, the English-language version shall control in the event of substantive inconsistencies. Subsequent revisions shall not retroactively extinguish rights previously and validly granted.
+
+---
+
 ## PUBLIC REPOSITORY LICENSE
 *(Applies to this and any other publicly accessible Starisian Technologies repository hosted on GitHub)*
 
 ### 1. OWNERSHIP AND SCOPE
 
-This repository and all contained files—including but not limited to source code, scripts, marketing systems, and project management documentation (collectively, the "Software")—are the exclusive property of Starisian Technologies.
+Subject to the General Terms, this repository and all contained files—including but not limited to source code, scripts, marketing systems, and project management documentation (collectively, the "Software")—are the exclusive property of Starisian Technologies.
 
 ### 2. LIMITED PERMISSIONS & GITHUB FORKING
 
@@ -22,7 +74,7 @@ Forking through the GitHub platform does not grant any right to use, execute, mo
 
 ### 3. PROHIBITED ACTIONS
 
-Except for the limited forking right described above, all other rights are reserved. You are **STRICTLY PROHIBITED** from:
+Except for the limited permissions described above, all other rights are reserved. You are **STRICTLY PROHIBITED** from:
 
 - **COMMERCIAL USE:** Running, executing, or using the Software for any commercial, SaaS, or revenue-generating purpose.
 - **MODIFICATION:** Creating derivative works or altering the code for use in other projects.
@@ -47,7 +99,7 @@ This agreement shall be governed by the laws of the State of California. Any leg
 ---
 
 **NOTICE: PROPRIETARY & CONFIDENTIAL**  
-All information contained herein is, and remains, the property of **Starisian Technologies**. The intellectual and technical concepts contained herein—including AI governance frameworks and PHP/JS/Python source code—are proprietary and protected by U.S. and international copyright, trade secret, and patent laws.
+Subject to the General Terms, all information contained herein is, and remains, the property of **Starisian Technologies**. The intellectual and technical concepts contained herein—including AI governance frameworks and PHP/JS/Python source code—are proprietary and protected by U.S. and international copyright, trade secret, and patent laws.
 
 ### 1. Authorized Access Only
 
