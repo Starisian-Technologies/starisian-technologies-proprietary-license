@@ -8,7 +8,7 @@ permissions:
 
 jobs:
   version:
-    uses: Starisian-Technologies/sparxstar-code-conformance/.github/workflows/version-drift-enforcement.yml@v1.4.0
+    uses: Starisian-Technologies/sparxstar-code-conformance/.github/workflows/version-drift-enforcement.yml@v3.0.1
     with:
       contract_ref: v1.4.0
       write_drift_record: false
