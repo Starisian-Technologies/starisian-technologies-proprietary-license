@@ -2,7 +2,6 @@
 # ************************************************************************
 # STARISIAN TECHNOLOGIES - PROPRIETARY AND CONFIDENTIAL
 # Copyright © 2026 Starisian Technologies (Max Barrett)
-# PATENT PENDING — Inventors: Max Barrett (@MaximillianGroup), Obafa (@Obafa, select applications)
 # Jurisdiction: Los Angeles, CA
 # ************************************************************************
 """License-header gate (CI job ``license-headers``).

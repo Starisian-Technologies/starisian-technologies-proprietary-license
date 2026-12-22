@@ -1,10 +1,10 @@
 # Starisian Technologies License Headers
 
-All Starisian Technologies code is **proprietary**. [`LICENSE.md`](LICENSE.md)
-is the only license. Every source file states that in one of the headers
-below. No other license, open source or source-available, applies to any
-file. No file may carry another license's header or identifier, including an
-`SPDX-License-Identifier` line or Business Source License fields.
+Starisian Technologies’ proprietary code is governed by [`LICENSE.md`](LICENSE.md).
+Use the headers below for Starisian’s own proprietary source files. The full
+license controls over these abbreviated notices, including its third-party,
+customer, partner and community materials provisions. Do not replace upstream
+notices or apply the proprietary header to third-party materials.
 
 The headers below are the only approved wording. Each one appears in every
 comment syntax the template covers. Change only the comment delimiters, never
@@ -60,7 +60,7 @@ Use in all primary source files (e.g., main modules, core libraries, dataset pro
 # ************************************************************************
 ```
 
-### Full, `<!-- -->`: HTML
+### Full, `<!-- -->`: HTML and Markdown where applicable
 
 ```text
 <!--
@@ -96,7 +96,6 @@ Use in secondary or supporting files (e.g., utility helpers, config files, templ
 /************************************************************************
  * STARISIAN TECHNOLOGIES - PROPRIETARY AND CONFIDENTIAL
  * Copyright © 2026 Starisian Technologies (Max Barrett)
- * PATENT PENDING — Inventors: Max Barrett (@MaximillianGroup), Obafa (@Obafa, select applications)
  * Jurisdiction: Los Angeles, CA
  ************************************************************************/
 ```
@@ -107,19 +106,17 @@ Use in secondary or supporting files (e.g., utility helpers, config files, templ
 # ************************************************************************
 # STARISIAN TECHNOLOGIES - PROPRIETARY AND CONFIDENTIAL
 # Copyright © 2026 Starisian Technologies (Max Barrett)
-# PATENT PENDING — Inventors: Max Barrett (@MaximillianGroup), Obafa (@Obafa, select applications)
 # Jurisdiction: Los Angeles, CA
 # ************************************************************************
 ```
 
-### Short, `<!-- -->`: HTML
+### Short, `<!-- -->`: HTML and Markdown where applicable
 
 ```text
 <!--
 ************************************************************************
 STARISIAN TECHNOLOGIES - PROPRIETARY AND CONFIDENTIAL
 Copyright © 2026 Starisian Technologies (Max Barrett)
-PATENT PENDING — Inventors: Max Barrett (@MaximillianGroup), Obafa (@Obafa, select applications)
 Jurisdiction: Los Angeles, CA
 ************************************************************************
 -->
@@ -137,24 +134,6 @@ Jurisdiction: Los Angeles, CA
 - `__init__.py` files are exempt. They may be empty or contain only package
   declarations.
 
-## Enforcement
-
-The CI job `license-headers` (`.github/workflows/license-headers.yml`) runs
-`python3 .github/scripts/check-license-headers.py`. It fails when either of the
-following is true.
-
-- A source file does not open with a header above. Source files are `.js`,
-  `.mjs`, `.cjs`, `.jsx`, `.ts`, `.tsx`, `.php`, `.py`, `.sh` and `.html`.
-  The check looks for **both** marker lines, which every header above
-  contains, within the first 25 lines:
-  - `Copyright © <year> Starisian Technologies (Max Barrett)`
-  - `STARISIAN TECHNOLOGIES PROPRIETARY AND CONFIDENTIAL`, or the Short
-    header's `STARISIAN TECHNOLOGIES - PROPRIETARY AND CONFIDENTIAL`
-- Any tracked file carries a marker of another license:
-  `SPDX-License-Identifier`, the Business Source License name or its
-  `Change License:` field, or the retired `Copyright (c) Starisian Technologies`
-  form. Only `LICENSE.md` and this file are exempt.
-
 Third-party, vendored and generated trees (`vendor/`, `node_modules/`, `dist/`,
 `build/`) keep their upstream notices and are not scanned. Files that cannot
 hold comments, such as JSON, are covered by `LICENSE.md` alone. The scan for
@@ -166,4 +145,4 @@ Run the same check locally before opening a pull request:
 python3 .github/scripts/check-license-headers.py
 ```
 
-*© 2026 Starisian Technologies (Max Barrett). All Rights Reserved. Patent Pending.*
+*© 2026 Starisian Technologies (Max Barrett). All Rights Reserved.*

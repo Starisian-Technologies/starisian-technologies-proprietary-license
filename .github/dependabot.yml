@@ -1,0 +1,20 @@
+# For each conformance update, synchronize contract_ref in the same PR before merging.
+# From the repository root, run the following after Dependabot changes the uses tag.
+# sed -i -E '/version-drift-enforcement.yml@v[0-9]+\.[0-9]+\.[0-9]+$/{h;}; /contract_ref:/{G;s/^( +contract_ref: ).*@(v[0-9]+\.[0-9]+\.[0-9]+)$/\1\2/;}' .github/workflows/conformance-pin.yml
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
+    cooldown:
+      default-days: 3
+    groups:
+      github-actions-minor-patch:
+        applies-to: version-updates
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
+      github-actions-security:
+        applies-to: security-updates
+        patterns: ["*"]

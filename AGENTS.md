@@ -8,12 +8,20 @@ installation, stale evidence and unresolved conflicts before dependent work.
 
 ## Governing registries
 
-- [Architecture Governance Registry](https://github.com/Starisian-Technologies/sparxstar-architecture-governance-registry)
-- [Code Conformance](https://github.com/Starisian-Technologies/sparxstar-code-conformance)
-- [Product Specification Registry](https://github.com/Starisian-Technologies/sparxstar-product-specification-registry)
-- [Contracts Registry](https://github.com/Starisian-Technologies/sparxstar-contracts-registry)
+- [Architecture Governance Registry](https://github.com/Starisian-Technologies/sparxstar-architecture-governance-registry) — governance, ADRs and invariants.
+- [Code Conformance](https://github.com/Starisian-Technologies/sparxstar-code-conformance) — shared workflows and how code is built and checked.
+- [Product Specification Registry](https://github.com/Starisian-Technologies/sparxstar-product-specification-registry) — product technical specifications.
+- [Contracts Registry](https://github.com/Starisian-Technologies/sparxstar-contracts-registry) — contracts between services.
 - [Infrastructure Contract Specification](https://github.com/Starisian-Technologies/sparxstar-infrastructure-contract-specification)
 - [Central PR review](https://github.com/Starisian-Technologies/sparxstar-pr-review) (private execution repository)
+
+## Work pointers
+
+- [Assigned issues only in this repository and reporting work needed elsewhere](https://github.com/Starisian-Technologies/starisian-technologies-proprietary-license/issues/13) (§2.1)
+- [Open work priorities](https://github.com/Starisian-Technologies/starisian-technologies-proprietary-license/issues/13) (§2.2) and [pull request review workflow](https://github.com/Starisian-Technologies/sparxstar-architecture-governance-registry/blob/main/standards/review-rules.md)
+- [Definition of Completeness and evidence table](https://github.com/Starisian-Technologies/sparxstar-architecture-governance-registry/blob/main/standards/definition-of-completeness.md)
+- [Required proprietary source-file header](LICENSE_HEADER.md)
+- [Verify current sources, never invent facts, and ask in the issue or PR before continuing an unclear decision](https://github.com/Starisian-Technologies/starisian-technologies-proprietary-license/issues/13) (§2.7–8)
 
 ## Working rules
 
@@ -28,12 +36,14 @@ installation, stale evidence and unresolved conflicts before dependent work.
 
 ## License: proprietary only
 
-All Starisian Technologies code is proprietary. [`LICENSE.md`](LICENSE.md) is
-the only license. Every source file opens with a header from
-[`LICENSE_HEADER.md`](LICENSE_HEADER.md), copied exactly in the file's comment
-syntax. Never add an SPDX identifier line, BSL 1.1 fields (Change Date,
-Change License), or any other license's header or name. Keep the `license-headers` CI
-job, and run it locally before opening a pull request:
+Starisian Technologies’ own proprietary code is governed by [`LICENSE.md`](LICENSE.md).
+Every proprietary source file opens with a header from [`LICENSE_HEADER.md`](LICENSE_HEADER.md),
+copied exactly in the file's comment syntax. Do not add other license markers to proprietary files.
+Third-party materials retain their upstream notices and licenses; do not change or remove
+required attribution. The header checker exempts vendored and generated trees. If a required
+third-party notice or license conflicts with the checker outside those trees, escalate for review
+rather than remove the notice or bypass the check. Keep the `license-headers` CI job, and run it
+locally before opening a pull request:
 
 ```bash
 python3 .github/scripts/check-license-headers.py
