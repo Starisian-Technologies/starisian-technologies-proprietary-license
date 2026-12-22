@@ -28,7 +28,7 @@ and [private security reporting](SECURITY.md) for this template.
 
 Starisian Technologies reserves its rights in its proprietary materials.
 Third-party, customer, partner and community materials retain their applicable
-rights. See [`LICENSE.md`](./LICENSE.md) for the full proposed terms.
+rights. See [`LICENSE.md`](./LICENSE.md) for the full terms.
 
 **This software is NOT open source.** Viewing this repository on GitHub does not grant any rights beyond those explicitly stated in `LICENSE.md` and the [GitHub Terms of Service](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service).
 

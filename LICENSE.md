@@ -1,8 +1,6 @@
 # STARISIAN TECHNOLOGIES PROPRIETARY LICENSE
 
-**Owner-approved version 1.0.0** · **Proposed effective date: December 20, 2026 (pending final review and publication)**
-
-Owner-approved terms; pending final review and publication. Not yet released or adopted across the portfolio.
+**Owner-approved version 1.0.0** · **Effective date: December 20, 2026**
 
 ## 1. Notice, scope and definitions
 
